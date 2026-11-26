@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Registre 39-45 : les blindés de la Seconde Guerre mondiale pour World of Tanks</title>
-  <meta name="description" content="Les blindés de la Seconde Guerre mondiale comparés en un écran : blindage, canon, vitesse et tier World of Tanks, alignés comme sur une feuille de garde.">
+  <title>Registre 39-45 : la bible des blindés de la Seconde Guerre mondiale pour World of Tanks</title>
+  <meta name="description" content="Comparateur de 12 blindés, index de 18 chars, lignes à grinder et chronologie 1939-1945 : les chiffres réels qui comptent en jeu, gravés dans l'acier.">
   <link rel="stylesheet" href="./fonts.css">
   <link rel="stylesheet" href="./page.css">
 </head>
@@ -15,134 +15,293 @@
       <a class="wordmark" href="#top">Registre 39-45</a>
       <div class="nav-links">
         <a href="#comparateur">Comparateur</a>
+        <a href="#lignes">Lignes</a>
+        <a href="#fiches">Fiches</a>
+        <a href="#reperes">Repères</a>
         <a href="#index">Index</a>
-        <a href="#lire-une-fiche">Lire une fiche</a>
       </div>
     </div>
   </nav>
 
-  <header class="hero">
-    <div class="container">
-      <h1>Le registre des blindés, 1939-1945</h1>
-      <p class="lead">Les chiffres qui comptent en jeu, alignés comme un plan.</p>
-      <div class="hero-actions">
-        <a class="btn btn--primary" href="#comparateur">Ouvrir le comparateur</a>
-        <a class="btn" href="#index">Parcourir l’index</a>
-      </div>
-      <figure class="fig fig--hero">
-        <div class="dim-val">188 t</div>
-        <div class="dim" aria-hidden="true"></div>
-        <div class="dim-ends">
-          <span>T-60, 5,8 t, 1941</span>
-          <span>Maus, 188 t, 1944</span>
+  <header class="hero container">
+    <div class="plate rivets">
+      <div>
+        <h1>Registre 39-45</h1>
+        <p class="lead">La bible des blindés de la Seconde Guerre mondiale, pensée pour World of Tanks&nbsp;: les chiffres réels qui comptent en jeu, la ligne à grinder, le char à choisir.</p>
+        <div class="hero-actions">
+          <a class="btn btn--primary" href="#comparateur">Ouvrir le comparateur</a>
+          <a class="btn" href="#lignes">Choisir une ligne</a>
         </div>
-        <figcaption>Du plus léger produit en série au plus lourd de la guerre : trois ans d’escalade.</figcaption>
-      </figure>
+      </div>
+      <div class="gauge" aria-hidden="true">
+        <div class="gauge-val">188&nbsp;t<small>Maus, 1944 — le plus lourd en jeu</small></div>
+        <div class="gauge-bar"><div class="gauge-fill"></div></div>
+        <div class="gauge-ticks"><span>T-60, 5,8&nbsp;t, 1941</span><span>Tiger&nbsp;I, 57&nbsp;t</span><span>Maus, 188&nbsp;t</span></div>
+      </div>
     </div>
   </header>
 
-  <section class="register section--tight" id="comparateur" aria-labelledby="comparateur-titre">
-    <div class="container">
-      <div class="register-head">
+  <section class="container" id="comparateur" aria-labelledby="comparateur-titre">
+    <div class="plate rivets">
+      <div class="plate-hd">
         <h2 id="comparateur-titre">Le comparateur</h2>
-        <p>Sept blindés de référence, côte à côte.</p>
+        <span class="hint">12 blindés · côte à côte</span>
       </div>
-      <div class="scroll-x">
-        <table>
-          <thead>
-            <tr>
-              <th scope="col">Blindé</th>
-              <th scope="col">Nation</th>
-              <th scope="col">Tier</th>
-              <th scope="col">Poids (t)</th>
-              <th scope="col">Caisse (mm)</th>
-              <th scope="col">Canon</th>
-              <th scope="col">Vitesse (km/h)</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr><td class="tank">T-34-85</td><td>URSS</td><td class="num">VI</td><td class="num">32,0</td><td class="num">45</td><td>85 mm ZiS-S-53</td><td class="num">55</td></tr>
-            <tr><td class="tank">KV-1</td><td>URSS</td><td class="num">V</td><td class="num">42,5</td><td class="num">75</td><td>76 mm F-32</td><td class="num">35</td></tr>
-            <tr><td class="tank">M4A3E8</td><td>USA</td><td class="num">VI</td><td class="num">33,6</td><td class="num">64</td><td>76 mm M1A1</td><td class="num">47</td></tr>
-            <tr><td class="tank">Cromwell</td><td>Royaume-Uni</td><td class="num">VI</td><td class="num">27,9</td><td class="num">64</td><td>QF 75 mm</td><td class="num">64</td></tr>
-            <tr><td class="tank">Panther</td><td>Allemagne</td><td class="num">VII</td><td class="num">44,8</td><td class="num">80</td><td>75 mm KwK 42</td><td class="num">46</td></tr>
-            <tr><td class="tank">Tiger I</td><td>Allemagne</td><td class="num">VII</td><td class="num">54,3</td><td class="num">100</td><td>88 mm KwK 36</td><td class="num">45</td></tr>
-            <tr><td class="tank">IS-2</td><td>URSS</td><td class="num">VII</td><td class="num">46,0</td><td class="num">120</td><td>122 mm D-25T</td><td class="num">37</td></tr>
-          </tbody>
-        </table>
-      </div>
-      <p class="sheet-note">Valeurs d’archives, arrondies ; les valeurs en jeu suivent le patch courant.</p>
-    </div>
-  </section>
-
-  <section class="section--tight" id="index" aria-labelledby="index-titre">
-    <div class="container">
-      <h2 id="index-titre">L’index</h2>
-      <div class="filters" role="group" aria-label="Filtrer par nation">
+      <div class="filters" role="group" aria-label="Filtrer le comparateur par nation">
         <button class="fbtn" type="button" data-nation="toutes" aria-pressed="true">Toutes</button>
         <button class="fbtn" type="button" data-nation="urss" aria-pressed="false">URSS</button>
         <button class="fbtn" type="button" data-nation="allemagne" aria-pressed="false">Allemagne</button>
         <button class="fbtn" type="button" data-nation="usa" aria-pressed="false">USA</button>
         <button class="fbtn" type="button" data-nation="royaume-uni" aria-pressed="false">Royaume-Uni</button>
-        <span class="ix-count" id="ix-count" role="status">11 blindés</span>
+        <span class="ix-count" data-count role="status">12 blindés</span>
+      </div>
+      <div class="scroll-x">
+        <table data-table>
+          <thead>
+            <tr>
+              <th scope="col">Blindé</th>
+              <th scope="col">Nation</th>
+              <th scope="col">Tier</th>
+              <th scope="col" class="num">Poids</th>
+              <th scope="col" class="num">Caisse front</th>
+              <th scope="col">Canon</th>
+              <th scope="col" class="num">Vitesse</th>
+              <th scope="col" class="num">Exemplaires</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-nation="urss"><td class="tank">T-34-85</td><td>URSS</td><td class="tier">VI</td><td class="num">32,0 t</td><td class="num">45 mm</td><td>85 mm ZiS-S-53</td><td class="num">55 km/h</td><td class="num">≈29 000</td></tr>
+            <tr data-nation="urss"><td class="tank">KV-1</td><td>URSS</td><td class="tier">V</td><td class="num">42,5 t</td><td class="num">75 mm</td><td>76 mm F-32</td><td class="num">35 km/h</td><td class="num">≈5 000</td></tr>
+            <tr data-nation="urss"><td class="tank">KV-2</td><td>URSS</td><td class="tier">VI</td><td class="num">52,0 t</td><td class="num">75 mm</td><td>152 mm M-10</td><td class="num">34 km/h</td><td class="num">≈330</td></tr>
+            <tr data-nation="urss"><td class="tank">IS-2</td><td>URSS</td><td class="tier">VII</td><td class="num">46,0 t</td><td class="num">120 mm</td><td>122 mm D-25T</td><td class="num">37 km/h</td><td class="num">≈3 850</td></tr>
+            <tr data-nation="usa"><td class="tank">M4 Sherman</td><td>USA</td><td class="tier">V</td><td class="num">30,3 t</td><td class="num">51 mm</td><td>75 mm M3</td><td class="num">40 km/h</td><td class="num">≈49 000 (tous types)</td></tr>
+            <tr data-nation="usa"><td class="tank">M4A3E8</td><td>USA</td><td class="tier">VI</td><td class="num">33,6 t</td><td class="num">64 mm</td><td>76 mm M1A1</td><td class="num">47 km/h</td><td class="num">variante du M4A3</td></tr>
+            <tr data-nation="royaume-uni"><td class="tank">Cromwell</td><td>Royaume-Uni</td><td class="tier">VI</td><td class="num">27,9 t</td><td class="num">64 mm</td><td>QF 75 mm</td><td class="num">64 km/h</td><td class="num">4 016</td></tr>
+            <tr data-nation="royaume-uni"><td class="tank">Churchill VII</td><td>Royaume-Uni</td><td class="tier">VI</td><td class="num">40,0 t</td><td class="num">152 mm</td><td>QF 75 mm</td><td class="num">21 km/h</td><td class="num">≈5 600 (tous types)</td></tr>
+            <tr data-nation="allemagne"><td class="tank">Panther</td><td>Allemagne</td><td class="tier">VII</td><td class="num">44,8 t</td><td class="num">80 mm à 55°</td><td>75 mm KwK 42 L/70</td><td class="num">46 km/h</td><td class="num">≈6 000</td></tr>
+            <tr data-nation="allemagne"><td class="tank">Tiger I</td><td>Allemagne</td><td class="tier">VII</td><td class="num">57,0 t</td><td class="num">100 mm</td><td>88 mm KwK 36 L/56</td><td class="num">45 km/h</td><td class="num">1 347</td></tr>
+            <tr data-nation="allemagne"><td class="tank">Tiger II</td><td>Allemagne</td><td class="tier">VIII</td><td class="num">68,5 t</td><td class="num">150 mm</td><td>88 mm KwK 43 L/71</td><td class="num">41,5 km/h</td><td class="num">492</td></tr>
+            <tr data-nation="allemagne"><td class="tank">Maus</td><td>Allemagne</td><td class="tier">X</td><td class="num">188,0 t</td><td class="num">200 mm</td><td>128 mm KwK 44</td><td class="num">13 km/h</td><td class="num">2 prototypes</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sheet-note">Poids en ordre de combat, blindage de caisse frontal, vitesse maximale sur route — valeurs d'archives arrondies. Tiers et noms selon World of Tanks, patch courant.</p>
+    </div>
+  </section>
+
+  <section class="container" id="lignes" aria-labelledby="lignes-titre">
+    <div class="plate rivets">
+      <div class="plate-hd">
+        <h2 id="lignes-titre">Choisir sa ligne</h2>
+        <span class="hint">trois grinds qui rapportent</span>
+      </div>
+      <div class="lines">
+        <div class="line">
+          <div class="line-top">
+            <h3>Lourde soviétique — le mur qui frappe</h3>
+            <span class="tier">tiers V → X</span>
+          </div>
+          <p>Le KV-1 apprend le placement à peu de frais&nbsp;: caisse de 75&nbsp;mm, canon correct, rien à prouver. On enchaîne ensuite vers les KV-3 et KV-4, puis les ST-I et IS-4 de fin d'arbre, des ancres qui tiennent une rue entière.</p>
+          <div class="chips">
+            <span class="chip"><b>V</b> KV-1</span>
+            <span class="chip"><b>VI</b> T-150 / KV-2</span>
+            <span class="chip"><b>VII</b> KV-3</span>
+            <span class="chip"><b>VIII</b> KV-4</span>
+            <span class="chip"><b>IX</b> ST-I</span>
+            <span class="chip"><b>X</b> IS-4</span>
+          </div>
+        </div>
+        <div class="line">
+          <div class="line-top">
+            <h3>Moyenne soviétique — la pente et le 85</h3>
+            <span class="tier">tiers V → X</span>
+          </div>
+          <p>La T-34 puis la T-34-85 enseignent l'angle&nbsp;: 45&nbsp;mm inclinés à 60° qui renvoient bien plus que leur épaisseur. La montée continue par la T-43 et la T-44 vers la T-54, l'une des moyennes les plus complètes du jeu.</p>
+          <div class="chips">
+            <span class="chip"><b>V</b> T-34</span>
+            <span class="chip"><b>VI</b> T-34-85</span>
+            <span class="chip"><b>VII</b> T-43</span>
+            <span class="chip"><b>VIII</b> T-44</span>
+            <span class="chip"><b>IX</b> T-54</span>
+            <span class="chip"><b>X</b> T-62A</span>
+          </div>
+        </div>
+        <div class="line">
+          <div class="line-top">
+            <h3>Croiseur britannique — l'initiative en héritage</h3>
+            <span class="tier">tiers V → X</span>
+          </div>
+          <p>La lignée du Meteor&nbsp;: Crusader, Cromwell puis Comet, des chars qui arrivent avant tout le monde et choisissent leur combat. Les Centurion de fin d'arbre ajoutent la tourelle stable et le tir en mouvement.</p>
+          <div class="chips">
+            <span class="chip"><b>V</b> Crusader</span>
+            <span class="chip"><b>VI</b> Cromwell</span>
+            <span class="chip"><b>VII</b> Comet</span>
+            <span class="chip"><b>VIII</b> Centurion Mk. 1</span>
+            <span class="chip"><b>IX</b> Centurion Mk. 7/1</span>
+            <span class="chip"><b>X</b> Centurion AX</span>
+          </div>
+        </div>
+      </div>
+      <p class="sheet-note">L'arbre évolue par patch&nbsp;; vérifie la voie exacte en jeu avant de lancer le grind.</p>
+    </div>
+  </section>
+
+  <section class="container" id="fiches" aria-labelledby="fiches-titre">
+    <div class="plate-hd" style="padding-inline:0">
+      <h2 id="fiches-titre">Les fiches atelier</h2>
+      <span class="hint">6 blindés, planche par planche</span>
+    </div>
+    <div class="plates-3">
+      <a class="fcard plate rivets" href="fiches/kv-1.html">
+        <span class="tier">V</span>
+        <span class="meta">URSS · lourd · 1940</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 48 h164 a9 9 0 0 1 0 16 H18 a9 9 0 0 1 0-16 Z"/><circle cx="36" cy="56" r="7"/><circle cx="66" cy="56" r="7"/><circle cx="96" cy="56" r="7"/><circle cx="126" cy="56" r="7"/><circle cx="156" cy="56" r="7"/><path d="M24 48 L28 30 H150 V48"/><path d="M64 30 V18 h56 V30"/><path d="M120 24 h44"/><path d="M76 18 v-3 h10 v3"/></svg>
+        <span class="go">Fiche KV-1</span>
+      </a>
+      <a class="fcard plate rivets" href="fiches/t-34-85.html">
+        <span class="tier">VI</span>
+        <span class="meta">URSS · moyen · 1944</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 48 h164 a9 9 0 0 1 0 16 H18 a9 9 0 0 1 0-16 Z"/><circle cx="36" cy="56" r="8"/><circle cx="66" cy="56" r="8"/><circle cx="96" cy="56" r="8"/><circle cx="126" cy="56" r="8"/><circle cx="156" cy="56" r="8"/><path d="M24 48 L30 32 H140 L156 48"/><path d="M74 32 L80 22 h38 l6 10"/><path d="M118 27 h58"/><path d="M86 22 v-3 h12 v3"/></svg>
+        <span class="go">Fiche T-34-85</span>
+      </a>
+      <a class="fcard plate rivets" href="fiches/cromwell.html">
+        <span class="tier">VI</span>
+        <span class="meta">Royaume-Uni · croiseur · 1944</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 50 h164 a8 8 0 0 1 0 14 H18 a8 8 0 0 1 0-14 Z"/><circle cx="38" cy="57" r="7"/><circle cx="68" cy="57" r="7"/><circle cx="98" cy="57" r="7"/><circle cx="128" cy="57" r="7"/><circle cx="158" cy="57" r="7"/><path d="M26 50 L32 36 q6 -4 14 -4 H140 q10 0 18 8 l6 10"/><path d="M72 32 L78 24 h40 l6 8"/><path d="M116 28 h58"/><path d="M84 24 v-3 h10 v3"/></svg>
+        <span class="go">Fiche Cromwell</span>
+      </a>
+      <a class="fcard plate rivets" href="fiches/tiger-i.html">
+        <span class="tier">VII</span>
+        <span class="meta">Allemagne · lourd · 1942</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 46 h164 a9 9 0 0 1 0 16 H18 a9 9 0 0 1 0-16 Z"/><circle cx="36" cy="54" r="7"/><circle cx="66" cy="54" r="7"/><circle cx="96" cy="54" r="7"/><circle cx="126" cy="54" r="7"/><circle cx="156" cy="54" r="7"/><path d="M24 46 V26 H152 V46"/><path d="M68 26 V14 h58 V26"/><path d="M126 20 h64"/><path d="M182 18 v4 h8"/><path d="M140 14 v-4 h14 v4"/></svg>
+        <span class="go">Fiche Tiger I</span>
+      </a>
+      <a class="fcard plate rivets" href="fiches/panther.html">
+        <span class="tier">VII</span>
+        <span class="meta">Allemagne · moyen · 1943</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 46 h164 a9 9 0 0 1 0 16 H18 a9 9 0 0 1 0-16 Z"/><circle cx="36" cy="54" r="8"/><circle cx="66" cy="54" r="8"/><circle cx="96" cy="54" r="8"/><circle cx="126" cy="54" r="8"/><circle cx="156" cy="54" r="8"/><path d="M24 46 L30 28 H96 L118 28 L160 40 V46"/><path d="M88 28 L94 16 h34 l6 12"/><path d="M132 22 h62"/><path d="M88 16 v-3 h12 v3"/></svg>
+        <span class="go">Fiche Panther</span>
+      </a>
+      <a class="fcard plate rivets" href="fiches/is-2.html">
+        <span class="tier">VII</span>
+        <span class="meta">URSS · lourd · 1944</span>
+        <svg viewBox="0 0 200 70" fill="none" stroke="currentColor" aria-hidden="true"><path d="M18 48 h164 a9 9 0 0 1 0 16 H18 a9 9 0 0 1 0-16 Z"/><circle cx="36" cy="56" r="8"/><circle cx="66" cy="56" r="8"/><circle cx="96" cy="56" r="8"/><circle cx="126" cy="56" r="8"/><circle cx="156" cy="56" r="8"/><path d="M24 48 L28 34 H96 L118 34 L154 44 V48"/><path d="M76 34 q10 -14 40 -12 q8 2 10 12"/><path d="M124 28 h58"/><path d="M170 25 v6 h8"/></svg>
+        <span class="go">Fiche IS-2</span>
+      </a>
+    </div>
+  </section>
+
+  <section class="container" id="reperes" aria-labelledby="reperes-titre">
+    <div class="plate rivets">
+      <div class="plate-hd">
+        <h2 id="reperes-titre">Repères 1939-1945</h2>
+        <span class="hint">ce qui a fait tourner les tourelles</span>
+      </div>
+      <div class="timeline">
+        <div class="tl-row"><span class="year">1939</span><p><b>Pologne.</b> La guerre éclate au rythme des Panzer III et IV&nbsp;: la pratique du blitzkrieg montre ce que pèsent vitesse et radio dans une bataille de chars.</p></div>
+        <div class="tl-row"><span class="year">1940</span><p><b>Chute de la France.</b> Les Britanniques en tirent le Churchill, lourd et lent&nbsp;; de l'autre côté, la collision avec le KV-1 et le T-34 change tout en URSS.</p></div>
+        <div class="tl-row"><span class="year">1941</span><p><b>Barbarossa.</b> Le choc du T-34&nbsp;: caisse inclinée à 60°, canon de 76&nbsp;mm, 50&nbsp;km/h — l'Allemagne découvre qu'elle a une guerre de blindés à réinventer.</p></div>
+        <div class="tl-row"><span class="year">1942</span><p><b>Tiger I.</b> Le 88&nbsp;mm KwK 36 entre en service en Afrique et en URSS&nbsp;: 100&nbsp;mm frontaux et une trajectoire tendue qui impose la distance.</p></div>
+        <div class="tl-row"><span class="year">1943</span><p><b>Koursk.</b> La plus grande bataille de blindés de l'histoire&nbsp;; le Panther et le Ferdinand y font leurs débuts, le KV-2 disparaît déjà des premières lignes.</p></div>
+        <div class="tl-row"><span class="year">1944</span><p><b>Normandie.</b> Cromwell et Sherman affrontent Tiger II dans le bocage&nbsp;; l'URSS aligne la T-34-85 et l'IS-2, qui ouvrent la route de Berlin.</p></div>
+        <div class="tl-row"><span class="year">1945</span><p><b>Fin de partie.</b> L'IS-3 défile à Berlin sans avoir combattu&nbsp;; le Maus reste à l'état de prototypes. La guerre a fait passer les blindés de 20 à 188 tonnes.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="container" id="index" aria-labelledby="index-titre">
+    <div class="plate rivets">
+      <div class="plate-hd">
+        <h2 id="index-titre">L'index complet</h2>
+        <span class="hint">18 blindés · filtre par nation et classe</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer l'index par nation">
+        <button class="fbtn" type="button" data-nation="toutes" aria-pressed="true">Toutes</button>
+        <button class="fbtn" type="button" data-nation="urss" aria-pressed="false">URSS</button>
+        <button class="fbtn" type="button" data-nation="allemagne" aria-pressed="false">Allemagne</button>
+        <button class="fbtn" type="button" data-nation="usa" aria-pressed="false">USA</button>
+        <button class="fbtn" type="button" data-nation="royaume-uni" aria-pressed="false">Royaume-Uni</button>
+        <span class="ix-count" data-count role="status">18 blindés</span>
+      </div>
+      <div class="filters" role="group" aria-label="Filtrer l'index par classe">
+        <button class="fbtn" type="button" data-klasse="toutes" aria-pressed="true">Toutes classes</button>
+        <button class="fbtn" type="button" data-klasse="leger" aria-pressed="false">Légers</button>
+        <button class="fbtn" type="button" data-klasse="moyen" aria-pressed="false">Moyens</button>
+        <button class="fbtn" type="button" data-klasse="lourd" aria-pressed="false">Lourds</button>
+        <button class="fbtn" type="button" data-klasse="chasseur" aria-pressed="false">Chasseurs</button>
       </div>
       <div class="ix-head" aria-hidden="true">
-        <span>Blindé</span><span>Classe</span><span class="num">Tier</span><span>Canon</span><span class="num">Année</span>
+        <span>Blindé</span><span>Nation</span><span>Tier</span><span>Classe</span><span class="num">Année</span><span class="num">Canon</span>
       </div>
       <div id="ix-list">
-        <div class="ix-row" data-nation="urss"><span class="name">T-60</span><span>Léger</span><span class="num">III</span><span>20 mm TNSh</span><span class="num">1941</span></div>
-        <div class="ix-row" data-nation="urss"><span class="name">KV-1</span><span>Lourd</span><span class="num">V</span><span>76 mm F-32</span><span class="num">1940</span></div>
-        <div class="ix-row" data-nation="urss"><span class="name">T-34-85</span><span>Moyen</span><span class="num">VI</span><span>85 mm ZiS-S-53</span><span class="num">1944</span></div>
-        <div class="ix-row" data-nation="urss"><span class="name">KV-2</span><span>Lourd</span><span class="num">VI</span><span>152 mm M-10</span><span class="num">1940</span></div>
-        <div class="ix-row" data-nation="urss"><span class="name">IS-2</span><span>Lourd</span><span class="num">VII</span><span>122 mm D-25T</span><span class="num">1943</span></div>
-        <div class="ix-row" data-nation="usa"><span class="name">M4 Sherman</span><span>Moyen</span><span class="num">V</span><span>75 mm M3</span><span class="num">1942</span></div>
-        <div class="ix-row" data-nation="usa"><span class="name">M4A3E8</span><span>Moyen</span><span class="num">VI</span><span>76 mm M1A1</span><span class="num">1944</span></div>
-        <div class="ix-row" data-nation="royaume-uni"><span class="name">Cromwell</span><span>Moyen</span><span class="num">VI</span><span>QF 75 mm</span><span class="num">1944</span></div>
-        <div class="ix-row" data-nation="allemagne"><span class="name">Tiger I</span><span>Lourd</span><span class="num">VII</span><span>88 mm KwK 36</span><span class="num">1942</span></div>
-        <div class="ix-row" data-nation="allemagne"><span class="name">Panther</span><span>Moyen</span><span class="num">VII</span><span>75 mm KwK 42</span><span class="num">1943</span></div>
-        <div class="ix-row" data-nation="allemagne"><span class="name">Maus</span><span>Lourd</span><span class="num">X</span><span>128 mm KwK 44</span><span class="num">1944</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="leger"><span class="name">T-60</span><span>URSS</span><span class="tier">III</span><span>Léger</span><span class="num">1941</span><span class="num">20 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="moyen"><span class="name">T-34-76</span><span>URSS</span><span class="tier">V</span><span>Moyen</span><span class="num">1940</span><span class="num">76 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="lourd"><span class="name">KV-1</span><span>URSS</span><span class="tier">V</span><span>Lourd</span><span class="num">1940</span><span class="num">76 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="moyen"><span class="name">T-34-85</span><span>URSS</span><span class="tier">VI</span><span>Moyen</span><span class="num">1944</span><span class="num">85 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="lourd"><span class="name">KV-2</span><span>URSS</span><span class="tier">VI</span><span>Lourd</span><span class="num">1940</span><span class="num">152 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="chasseur"><span class="name">SU-100</span><span>URSS</span><span class="tier">VI</span><span>Chasseur</span><span class="num">1944</span><span class="num">100 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="lourd"><span class="name">IS-2</span><span>URSS</span><span class="tier">VII</span><span>Lourd</span><span class="num">1943</span><span class="num">122 mm</span></div>
+        <div class="ix-row" data-nation="urss" data-klasse="lourd"><span class="name">IS-3</span><span>URSS</span><span class="tier">VIII</span><span>Lourd</span><span class="num">1945</span><span class="num">122 mm</span></div>
+        <div class="ix-row" data-nation="usa" data-klasse="moyen"><span class="name">M4 Sherman</span><span>USA</span><span class="tier">V</span><span>Moyen</span><span class="num">1942</span><span class="num">75 mm</span></div>
+        <div class="ix-row" data-nation="usa" data-klasse="chasseur"><span class="name">M18 Hellcat</span><span>USA</span><span class="tier">VI</span><span>Chasseur</span><span class="num">1944</span><span class="num">76 mm</span></div>
+        <div class="ix-row" data-nation="usa" data-klasse="moyen"><span class="name">M4A3E8</span><span>USA</span><span class="tier">VI</span><span>Moyen</span><span class="num">1944</span><span class="num">76 mm</span></div>
+        <div class="ix-row" data-nation="royaume-uni" data-klasse="moyen"><span class="name">Crusader</span><span>Royaume-Uni</span><span class="tier">V</span><span>Moyen</span><span class="num">1941</span><span class="num">57 mm</span></div>
+        <div class="ix-row" data-nation="royaume-uni" data-klasse="lourd"><span class="name">Churchill VII</span><span>Royaume-Uni</span><span class="tier">VI</span><span>Lourd</span><span class="num">1943</span><span class="num">75 mm</span></div>
+        <div class="ix-row" data-nation="royaume-uni" data-klasse="moyen"><span class="name">Cromwell</span><span>Royaume-Uni</span><span class="tier">VI</span><span>Moyen</span><span class="num">1944</span><span class="num">75 mm</span></div>
+        <div class="ix-row" data-nation="allemagne" data-klasse="moyen"><span class="name">Panther</span><span>Allemagne</span><span class="tier">VII</span><span>Moyen</span><span class="num">1943</span><span class="num">75 mm</span></div>
+        <div class="ix-row" data-nation="allemagne" data-klasse="lourd"><span class="name">Tiger I</span><span>Allemagne</span><span class="tier">VII</span><span>Lourd</span><span class="num">1942</span><span class="num">88 mm</span></div>
+        <div class="ix-row" data-nation="allemagne" data-klasse="chasseur"><span class="name">Ferdinand</span><span>Allemagne</span><span class="tier">VIII</span><span>Chasseur</span><span class="num">1943</span><span class="num">88 mm</span></div>
+        <div class="ix-row" data-nation="allemagne" data-klasse="lourd"><span class="name">Maus</span><span>Allemagne</span><span class="tier">X</span><span>Lourd</span><span class="num">1944</span><span class="num">128 mm</span></div>
       </div>
     </div>
   </section>
 
-  <section class="section" id="lire-une-fiche" aria-labelledby="lire-titre">
-    <div class="container">
+  <section class="container" id="lire" aria-labelledby="lire-titre">
+    <div class="plate rivets">
+      <div class="plate-hd">
+        <h2 id="lire-titre">Lire un blindé</h2>
+        <span class="hint">six lignes qui changent la décision</span>
+      </div>
       <div class="read-rows">
-        <h2 id="lire-titre">Lire une fiche</h2>
-        <p class="lead">Quatre lignes qui changent la décision.</p>
-        <h3>Le blindage</h3>
-        <p>Un angle vaut un blindage : lisez la pente avant le chiffre.</p>
+        <h3>La pente</h3>
+        <p>Un angle vaut un blindage&nbsp;: 45&nbsp;mm inclinés à 60° arrêtent plus que 100&nbsp;mm droits. Le T-34 l'a prouvé, le Panther l'a copié.</p>
         <h3>Le canon</h3>
-        <p>À distance, la vélocité et la précision décident avant le calibre.</p>
+        <p>Le calibre ne dit pas tout&nbsp;: le 75&nbsp;mm long du Panther perce mieux que le 122&nbsp;mm court du KV-2 à distance. Longueur de tube, d'abord.</p>
+        <h3>Les munitions</h3>
+        <p>Perforant pour le fer, explosif pour le toit ouvert&nbsp;: comme en 1943 à Koursk, le bon obus dépend de la cible, pas de l'habitude.</p>
         <h3>La mobilité</h3>
-        <p>Un lourd tient une rue, un rapide tient une ligne.</p>
+        <p>Un lourd tient une rue, un rapide tient une ligne. Le Cromwell à 64&nbsp;km/h n'a pas le blindage du Tiger&nbsp;: il a le choix du terrain.</p>
         <h3>Le tier</h3>
-        <p>Le tier place le blindé, il ne le classe pas.</p>
+        <p>Le tier place le blindé, il ne le classe pas&nbsp;: un VI bien joué gagne un VIII mal engagé.</p>
+        <h3>La masse</h3>
+        <p>Entre 5,8&nbsp;t et 188&nbsp;t, tout se paie&nbsp;: tonnage lourd = vitesse lente. Le Maus ne fuit jamais, il n'avance jamais.</p>
       </div>
     </div>
   </section>
 
-  <section class="close-band section--tight" aria-labelledby="close-titre">
+  <section class="close-band" aria-labelledby="close-titre">
     <div class="container">
-      <h2 id="close-titre">Trois premières lignes</h2>
+      <div class="plate-hd" style="padding-inline:0">
+        <h2 id="close-titre">Trois premières lignes</h2>
+        <span class="hint">si tu commences aujourd'hui</span>
+      </div>
       <div class="picks">
-        <div class="pick">
-          <h3>KV-1</h3>
-          <span class="meta">URSS, tier V</span>
-          <p>75 mm droits : le mur qui apprend le placement.</p>
+        <div class="pick plate rivets">
+          <span class="tier">V</span>
+          <span class="meta">KV-1 · URSS · lourd</span>
+          <p>75&nbsp;mm droits&nbsp;: le mur qui apprend le placement.</p>
         </div>
-        <div class="pick">
-          <h3>T-34-85</h3>
-          <span class="meta">URSS, tier VI</span>
+        <div class="pick plate rivets">
+          <span class="tier">VI</span>
+          <span class="meta">T-34-85 · URSS · moyen</span>
           <p>Canon correct, caisse vive, aucune mauvaise carte.</p>
         </div>
-        <div class="pick">
-          <h3>Cromwell</h3>
-          <span class="meta">Royaume-Uni, tier VI</span>
-          <p>64 km/h et l’initiative en héritage.</p>
+        <div class="pick plate rivets">
+          <span class="tier">VI</span>
+          <span class="meta">Cromwell · Royaume-Uni · croiseur</span>
+          <p>64&nbsp;km/h&nbsp;: l'initiative en héritage.</p>
         </div>
       </div>
-      <a class="btn" href="#comparateur">Revenir au comparateur</a>
     </div>
   </section>
 
@@ -151,27 +310,45 @@
       <span class="wordmark">Registre 39-45</span>
       <div class="footer-links">
         <a href="#comparateur">Comparateur</a>
+        <a href="#lignes">Lignes</a>
+        <a href="#fiches">Fiches</a>
+        <a href="#reperes">Repères</a>
         <a href="#index">Index</a>
-        <a href="#lire-une-fiche">Lire une fiche</a>
       </div>
-      <p class="footer-note">Valeurs d’archives, arrondies ; les valeurs en jeu suivent le patch courant. Projet indépendant, sans lien avec Wargaming.</p>
+      <p class="footer-note">Valeurs d'archives arrondies&nbsp;; les valeurs en jeu suivent le patch courant. Projet indépendant, sans lien avec Wargaming.</p>
     </div>
   </footer>
 
   <script>
-    document.querySelectorAll('.fbtn').forEach((btn) => {
-      btn.addEventListener('click', () => {
-        document.querySelectorAll('.fbtn').forEach((other) => other.setAttribute('aria-pressed', String(other === btn)));
-        const nation = btn.dataset.nation;
-        let visible = 0;
-        document.querySelectorAll('.ix-row').forEach((row) => {
-          const show = nation === 'toutes' || row.dataset.nation === nation;
-          row.hidden = !show;
-          if (show) visible += 1;
+    function bindFilter(groupSel, rowSel, countSel) {
+      const groups = document.querySelectorAll(groupSel);
+      const rows = document.querySelectorAll(rowSel);
+      const count = document.querySelector(countSel);
+      if (!groups.length) return;
+      const state = { nation: 'toutes', klasse: 'toutes' };
+      groups.forEach((group) => {
+        group.querySelectorAll('.fbtn').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const key = btn.dataset.nation !== undefined ? 'nation' : 'klasse';
+            state[key] = btn.dataset.nation ?? btn.dataset.klasse;
+            group.querySelectorAll('.fbtn').forEach((other) => {
+              other.setAttribute('aria-pressed', String(other === btn));
+            });
+            let visible = 0;
+            rows.forEach((row) => {
+              const okNation = state.nation === 'toutes' || row.dataset.nation === state.nation;
+              const okKlasse = state.klasse === 'toutes' || row.dataset.klasse === state.klasse;
+              const show = okNation && okKlasse;
+              row.hidden = !show;
+              if (show) visible += 1;
+            });
+            if (count) count.textContent = visible + (visible > 1 ? ' blindés' : ' blindé');
+          });
         });
-        document.getElementById('ix-count').textContent = visible + (visible > 1 ? ' blindés' : ' blindé');
       });
-    });
+    }
+    bindFilter('#comparateur .filters', '[data-table] tbody tr', '#comparateur [data-count]');
+    bindFilter('#index .filters', '#ix-list .ix-row', '#index [data-count]');
   </script>
 
 </body>

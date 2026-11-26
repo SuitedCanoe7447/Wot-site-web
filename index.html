@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registre 39-45 : les blindés de la Seconde Guerre mondiale pour World of Tanks</title>
+  <meta name="description" content="Les blindés de la Seconde Guerre mondiale comparés en un écran : blindage, canon, vitesse et tier World of Tanks, alignés comme sur une feuille de garde.">
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./page.css">
+</head>
+<body id="top">
+
+  <nav class="nav" aria-label="Navigation principale">
+    <div class="container">
+      <a class="wordmark" href="#top">Registre 39-45</a>
+      <div class="nav-links">
+        <a href="#comparateur">Comparateur</a>
+        <a href="#index">Index</a>
+        <a href="#lire-une-fiche">Lire une fiche</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <div class="container">
+      <h1>Le registre des blindés, 1939-1945</h1>
+      <p class="lead">Les chiffres qui comptent en jeu, alignés comme un plan.</p>
+      <div class="hero-actions">
+        <a class="btn btn--primary" href="#comparateur">Ouvrir le comparateur</a>
+        <a class="btn" href="#index">Parcourir l’index</a>
+      </div>
+      <figure class="fig fig--hero">
+        <div class="dim-val">188 t</div>
+        <div class="dim" aria-hidden="true"></div>
+        <div class="dim-ends">
+          <span>T-60, 5,8 t, 1941</span>
+          <span>Maus, 188 t, 1944</span>
+        </div>
+        <figcaption>Du plus léger produit en série au plus lourd de la guerre : trois ans d’escalade.</figcaption>
+      </figure>
+    </div>
+  </header>
+
+  <section class="register section--tight" id="comparateur" aria-labelledby="comparateur-titre">
+    <div class="container">
+      <div class="register-head">
+        <h2 id="comparateur-titre">Le comparateur</h2>
+        <p>Sept blindés de référence, côte à côte.</p>
+      </div>
+      <div class="scroll-x">
+        <table>
+          <thead>
+            <tr>
+              <th scope="col">Blindé</th>
+              <th scope="col">Nation</th>
+              <th scope="col">Tier</th>
+              <th scope="col">Poids (t)</th>
+              <th scope="col">Caisse (mm)</th>
+              <th scope="col">Canon</th>
+              <th scope="col">Vitesse (km/h)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td class="tank">T-34-85</td><td>URSS</td><td class="num">VI</td><td class="num">32,0</td><td class="num">45</td><td>85 mm ZiS-S-53</td><td class="num">55</td></tr>
+            <tr><td class="tank">KV-1</td><td>URSS</td><td class="num">V</td><td class="num">42,5</td><td class="num">75</td><td>76 mm F-32</td><td class="num">35</td></tr>
+            <tr><td class="tank">M4A3E8</td><td>USA</td><td class="num">VI</td><td class="num">33,6</td><td class="num">64</td><td>76 mm M1A1</td><td class="num">47</td></tr>
+            <tr><td class="tank">Cromwell</td><td>Royaume-Uni</td><td class="num">VI</td><td class="num">27,9</td><td class="num">64</td><td>QF 75 mm</td><td class="num">64</td></tr>
+            <tr><td class="tank">Panther</td><td>Allemagne</td><td class="num">VII</td><td class="num">44,8</td><td class="num">80</td><td>75 mm KwK 42</td><td class="num">46</td></tr>
+            <tr><td class="tank">Tiger I</td><td>Allemagne</td><td class="num">VII</td><td class="num">54,3</td><td class="num">100</td><td>88 mm KwK 36</td><td class="num">45</td></tr>
+            <tr><td class="tank">IS-2</td><td>URSS</td><td class="num">VII</td><td class="num">46,0</td><td class="num">120</td><td>122 mm D-25T</td><td class="num">37</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="sheet-note">Valeurs d’archives, arrondies ; les valeurs en jeu suivent le patch courant.</p>
+    </div>
+  </section>
+
+  <section class="section--tight" id="index" aria-labelledby="index-titre">
+    <div class="container">
+      <h2 id="index-titre">L’index</h2>
+      <div class="filters" role="group" aria-label="Filtrer par nation">
+        <button class="fbtn" type="button" data-nation="toutes" aria-pressed="true">Toutes</button>
+        <button class="fbtn" type="button" data-nation="urss" aria-pressed="false">URSS</button>
+        <button class="fbtn" type="button" data-nation="allemagne" aria-pressed="false">Allemagne</button>
+        <button class="fbtn" type="button" data-nation="usa" aria-pressed="false">USA</button>
+        <button class="fbtn" type="button" data-nation="royaume-uni" aria-pressed="false">Royaume-Uni</button>
+        <span class="ix-count" id="ix-count" role="status">11 blindés</span>
+      </div>
+      <div class="ix-head" aria-hidden="true">
+        <span>Blindé</span><span>Classe</span><span class="num">Tier</span><span>Canon</span><span class="num">Année</span>
+      </div>
+      <div id="ix-list">
+        <div class="ix-row" data-nation="urss"><span class="name">T-60</span><span>Léger</span><span class="num">III</span><span>20 mm TNSh</span><span class="num">1941</span></div>
+        <div class="ix-row" data-nation="urss"><span class="name">KV-1</span><span>Lourd</span><span class="num">V</span><span>76 mm F-32</span><span class="num">1940</span></div>
+        <div class="ix-row" data-nation="urss"><span class="name">T-34-85</span><span>Moyen</span><span class="num">VI</span><span>85 mm ZiS-S-53</span><span class="num">1944</span></div>
+        <div class="ix-row" data-nation="urss"><span class="name">KV-2</span><span>Lourd</span><span class="num">VI</span><span>152 mm M-10</span><span class="num">1940</span></div>
+        <div class="ix-row" data-nation="urss"><span class="name">IS-2</span><span>Lourd</span><span class="num">VII</span><span>122 mm D-25T</span><span class="num">1943</span></div>
+        <div class="ix-row" data-nation="usa"><span class="name">M4 Sherman</span><span>Moyen</span><span class="num">V</span><span>75 mm M3</span><span class="num">1942</span></div>
+        <div class="ix-row" data-nation="usa"><span class="name">M4A3E8</span><span>Moyen</span><span class="num">VI</span><span>76 mm M1A1</span><span class="num">1944</span></div>
+        <div class="ix-row" data-nation="royaume-uni"><span class="name">Cromwell</span><span>Moyen</span><span class="num">VI</span><span>QF 75 mm</span><span class="num">1944</span></div>
+        <div class="ix-row" data-nation="allemagne"><span class="name">Tiger I</span><span>Lourd</span><span class="num">VII</span><span>88 mm KwK 36</span><span class="num">1942</span></div>
+        <div class="ix-row" data-nation="allemagne"><span class="name">Panther</span><span>Moyen</span><span class="num">VII</span><span>75 mm KwK 42</span><span class="num">1943</span></div>
+        <div class="ix-row" data-nation="allemagne"><span class="name">Maus</span><span>Lourd</span><span class="num">X</span><span>128 mm KwK 44</span><span class="num">1944</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="lire-une-fiche" aria-labelledby="lire-titre">
+    <div class="container">
+      <div class="read-rows">
+        <h2 id="lire-titre">Lire une fiche</h2>
+        <p class="lead">Quatre lignes qui changent la décision.</p>
+        <h3>Le blindage</h3>
+        <p>Un angle vaut un blindage : lisez la pente avant le chiffre.</p>
+        <h3>Le canon</h3>
+        <p>À distance, la vélocité et la précision décident avant le calibre.</p>
+        <h3>La mobilité</h3>
+        <p>Un lourd tient une rue, un rapide tient une ligne.</p>
+        <h3>Le tier</h3>
+        <p>Le tier place le blindé, il ne le classe pas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="close-band section--tight" aria-labelledby="close-titre">
+    <div class="container">
+      <h2 id="close-titre">Trois premières lignes</h2>
+      <div class="picks">
+        <div class="pick">
+          <h3>KV-1</h3>
+          <span class="meta">URSS, tier V</span>
+          <p>75 mm droits : le mur qui apprend le placement.</p>
+        </div>
+        <div class="pick">
+          <h3>T-34-85</h3>
+          <span class="meta">URSS, tier VI</span>
+          <p>Canon correct, caisse vive, aucune mauvaise carte.</p>
+        </div>
+        <div class="pick">
+          <h3>Cromwell</h3>
+          <span class="meta">Royaume-Uni, tier VI</span>
+          <p>64 km/h et l’initiative en héritage.</p>
+        </div>
+      </div>
+      <a class="btn" href="#comparateur">Revenir au comparateur</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <span class="wordmark">Registre 39-45</span>
+      <div class="footer-links">
+        <a href="#comparateur">Comparateur</a>
+        <a href="#index">Index</a>
+        <a href="#lire-une-fiche">Lire une fiche</a>
+      </div>
+      <p class="footer-note">Valeurs d’archives, arrondies ; les valeurs en jeu suivent le patch courant. Projet indépendant, sans lien avec Wargaming.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.querySelectorAll('.fbtn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.fbtn').forEach((other) => other.setAttribute('aria-pressed', String(other === btn)));
+        const nation = btn.dataset.nation;
+        let visible = 0;
+        document.querySelectorAll('.ix-row').forEach((row) => {
+          const show = nation === 'toutes' || row.dataset.nation === nation;
+          row.hidden = !show;
+          if (show) visible += 1;
+        });
+        document.getElementById('ix-count').textContent = visible + (visible > 1 ? ' blindés' : ' blindé');
+      });
+    });
+  </script>
+
+</body>
+</html>

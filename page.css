@@ -289,3 +289,64 @@ figure.board figcaption { color: var(--ink-faint); font-size: 0.82rem; margin-to
   .hero .plate { grid-template-columns: 1fr; }
   .nav .container { padding-block: 0.5rem; }
 }
+
+/* ---------- école : XP, grades, leçons, quiz ---------- */
+
+.rank-row { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin-top: var(--space-md); position: relative; }
+.rank-chip {
+  display: inline-flex; align-items: baseline; gap: 0.5rem;
+  padding: 0.5rem 0.9rem; border: 1px solid var(--amber-deep); border-radius: var(--plate-radius);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.04), rgba(0, 0, 0, 0.2));
+}
+.rank-chip .r-name { font-family: var(--font-display); color: var(--amber); font-size: 1.1rem; }
+.rank-chip .r-xp { font-family: var(--font-data); font-size: 0.8rem; color: var(--ink-dim); }
+.rank-next { font-family: var(--font-data); font-size: 0.8rem; color: var(--ink-faint); }
+.xp-track { flex: 1 1 12rem; min-width: 10rem; height: 10px; background: var(--ground); border: 1px solid var(--line); border-radius: 2px; box-shadow: 0 2px 4px rgba(0, 0, 0, 0.45) inset; }
+.xp-bar { height: 100%; width: 0; background: linear-gradient(90deg, var(--amber-deep), var(--amber)); transition: width 0.8s cubic-bezier(0.16, 1, 0.3, 1); }
+.xp-pulse .rank-chip { border-color: var(--amber); box-shadow: 0 0 0 1px var(--amber); }
+
+.lesson { margin-bottom: var(--space-md); }
+.lesson.is-read { border-color: var(--line); }
+.lesson.is-read .plate-hd { border-bottom-color: var(--line); }
+.lesson-body { padding: var(--space-md); display: grid; gap: var(--space-sm); }
+.lesson-body p { color: var(--ink-dim); }
+.points { margin: 0.25rem 0 0.5rem; padding: 0.75rem 0.9rem 0.75rem 2rem; border-left: none; border: 1px solid var(--line); border-radius: var(--plate-radius); background: var(--ground); }
+.points li { color: var(--ink); margin-block: 0.25rem; }
+.points li::marker { color: var(--amber); content: "■  "; font-size: 0.7rem; }
+.lesson.is-read .btn[disabled] { opacity: 1; background: var(--plate); color: var(--amber); border-color: var(--amber-deep); cursor: default; }
+.lessons-grid { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-md); }
+@media (max-width: 60rem) { .lessons-grid { grid-template-columns: 1fr; } }
+
+.quiz-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-md); }
+@media (max-width: 60rem) { .quiz-grid { grid-template-columns: 1fr; } }
+.quiz { padding: var(--space-md); display: grid; align-content: start; gap: var(--space-sm); min-height: 21rem; }
+.quiz-intro { display: grid; gap: 0.5rem; align-content: start; }
+.quiz-intro .hint { display: block; }
+.quiz-best { font-family: var(--font-data); font-size: 0.85rem; color: var(--ink-dim); }
+.quiz-best b { color: var(--amber); }
+.quiz-intro .btn, .quiz-result .btn { justify-self: start; }
+.quiz-result { display: grid; gap: 0.6rem; justify-items: start; align-content: start; }
+.quiz-score { font-family: var(--font-display); font-size: 3rem; line-height: 1; color: var(--amber); }
+.quiz-score span { font-size: 1.4rem; color: var(--ink-faint); }
+.quiz-result p { color: var(--ink-dim); }
+.quiz-gain { font-family: var(--font-data); color: var(--amber); }
+.quiz-actions { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+.quiz-q { display: grid; gap: 0.6rem; align-content: start; }
+.quiz-meta { display: flex; justify-content: space-between; gap: 0.5rem; }
+.quiz-sil { padding: 0.5rem 0; color: var(--ink-dim); }
+.quiz-sil svg { width: 100%; max-width: 15rem; height: auto; display: block; margin-inline: auto; }
+.quiz-ask { font-weight: 600; }
+.quiz-opts { display: grid; gap: 0.4rem; }
+.qopt {
+  text-align: left; cursor: pointer; min-height: 44px; padding: 0.55rem 0.8rem;
+  font-family: var(--font-body); font-size: 0.92rem; color: var(--ink);
+  background: var(--ground); border: 1px solid var(--line); border-radius: var(--plate-radius);
+}
+.qopt:hover { border-color: var(--line-2); background: var(--plate); }
+.qopt.is-ok { border-color: var(--amber); background: var(--amber-deep); color: oklch(20% 0.03 85); font-weight: 600; }
+.qopt.is-ko { border-color: var(--signal); color: var(--signal); background: rgba(255, 60, 40, 0.08); }
+.qopt:disabled { cursor: default; }
+.quiz-fb { min-height: 1.2rem; font-family: var(--font-data); font-size: 0.85rem; color: var(--ink-faint); }
+
+/* divertisseurs de section : soudure */
+.weld { border: 0; height: 0; margin: 0 auto; width: 100%; }

@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Registre 39-45 : la bible des blindés de la Seconde Guerre mondiale pour World of Tanks</title>
-  <meta name="description" content="Comparateur de 12 blindés, index de 18 chars, lignes à grinder et chronologie 1939-1945 : les chiffres réels qui comptent en jeu, gravés dans l'acier.">
+  <title>Registre 39-45 : l'école des blindés de la Seconde Guerre mondiale — cours et entraînements pour World of Tanks</title>
+  <meta name="description" content="Cours, leçons et entraînements sur les blindés de 1939-1945 : le plus tu passes de temps, le plus tu es fort. Comparateur de 12 chars, index de 18, fiches atelier cotées.">
   <link rel="stylesheet" href="./fonts.css">
   <link rel="stylesheet" href="./page.css">
 </head>
@@ -14,10 +14,10 @@
     <div class="container">
       <a class="wordmark" href="#top">Registre 39-45</a>
       <div class="nav-links">
+        <a href="#lecons">Leçons</a>
+        <a href="#entrainements">Entraînements</a>
         <a href="#comparateur">Comparateur</a>
-        <a href="#lignes">Lignes</a>
         <a href="#fiches">Fiches</a>
-        <a href="#reperes">Repères</a>
         <a href="#index">Index</a>
       </div>
     </div>
@@ -27,10 +27,15 @@
     <div class="plate rivets">
       <div>
         <h1>Registre 39-45</h1>
-        <p class="lead">La bible des blindés de la Seconde Guerre mondiale, pensée pour World of Tanks&nbsp;: les chiffres réels qui comptent en jeu, la ligne à grinder, le char à choisir.</p>
+        <p class="lead">L'école de tir des blindés de la Seconde Guerre mondiale. Cours, entraînements et chiffres d'archives&nbsp;: plus tu passes de temps ici, plus tu es fort en jeu.</p>
+        <div class="rank-row">
+          <span class="rank-chip" data-xp-pulse><span class="r-name" data-rank>Recrue</span><span class="r-xp" data-xp-total>0 XP</span></span>
+          <span class="rank-next" data-rank-next></span>
+          <span class="xp-track"><span class="xp-bar" data-xp-bar></span></span>
+        </div>
         <div class="hero-actions">
-          <a class="btn btn--primary" href="#comparateur">Ouvrir le comparateur</a>
-          <a class="btn" href="#lignes">Choisir une ligne</a>
+          <a class="btn btn--primary" href="#entrainements">Commencer l'entraînement</a>
+          <a class="btn" href="#lecons">Ouvrir les leçons</a>
         </div>
       </div>
       <div class="gauge" aria-hidden="true">
@@ -40,6 +45,26 @@
       </div>
     </div>
   </header>
+
+  <section class="container" id="lecons" aria-labelledby="lecons-titre">
+    <div class="plate-hd" style="padding-inline:0">
+      <h2 id="lecons-titre">Le cours</h2>
+      <span class="hint">6 leçons · +15 XP par leçon lue</span>
+    </div>
+    <div class="lessons-grid" id="lesson-list"></div>
+  </section>
+
+  <section class="container" id="entrainements" aria-labelledby="entrainements-titre">
+    <div class="plate-hd" style="padding-inline:0">
+      <h2 id="entrainements-titre">Les entraînements</h2>
+      <span class="hint">3 batteries · +8 XP par bonne réponse</span>
+    </div>
+    <div class="quiz-grid">
+      <div class="quiz plate rivets" id="quiz-silhouettes"></div>
+      <div class="quiz plate rivets" id="quiz-stats"></div>
+      <div class="quiz plate rivets" id="quiz-reperes"></div>
+    </div>
+  </section>
 
   <section class="container" id="comparateur" aria-labelledby="comparateur-titre">
     <div class="plate rivets">
@@ -309,10 +334,10 @@
     <div class="container">
       <span class="wordmark">Registre 39-45</span>
       <div class="footer-links">
+        <a href="#lecons">Leçons</a>
+        <a href="#entrainements">Entraînements</a>
         <a href="#comparateur">Comparateur</a>
-        <a href="#lignes">Lignes</a>
         <a href="#fiches">Fiches</a>
-        <a href="#reperes">Repères</a>
         <a href="#index">Index</a>
       </div>
       <p class="footer-note">Valeurs d'archives arrondies&nbsp;; les valeurs en jeu suivent le patch courant. Projet indépendant, sans lien avec Wargaming.</p>
@@ -350,6 +375,7 @@
     bindFilter('#comparateur .filters', '[data-table] tbody tr', '#comparateur [data-count]');
     bindFilter('#index .filters', '#ix-list .ix-row', '#index [data-count]');
   </script>
+  <script src="./app.js"></script>
 
 </body>
 </html>

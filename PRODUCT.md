@@ -18,3 +18,6 @@ Comparer les blindés (blindage, canon, vitesse, poids), choisir une ligne à gr
 - Français.
 - Site statique, sans dépendance.
 - Ancien thème « plan bleu » rejeté par l'utilisateur (trop plat, rejet général). Ambiance demandée : foncé acier / militaire. Pas d'emblème lié au militarisme ou aux régimes de l'époque (rayons de drapeau, insignes) — formes neutres uniquement.
+
+## Pivot (demande utilisateur v3)
+Le site devient une école : « plus tu passes de temps dessus, plus tu es fort ». Ajouter cours, leçons et entraînements avec progression persistante (XP, grades) ; garder le volet référence (comparateur, index, fiches, repères). Le design reste « plaque d'acier » mais doit être retravaillé en profondeur — l'utilisateur juge la v2 « pas fou ».

@@ -33,3 +33,9 @@ Auto-hébergées (Fontsource) dans `fonts/`, déclarées dans `fonts.css` (woff2
 
 ## Provenance des rasters
 Captures de vérification (dev-only, non livrées) : `.hallmark/shots/index-1280.png`, `index-375.png`, `tiger-1280.png`, `kv-375.png` — rendues via Chromium headless (@sparticuz) local, polices chargées 6/6.
+
+## École (v3)
+- Système de progression : XP en localStorage (`r3945.*`), 9 grades (Recrue → Général), barre XP ambre dans le héros, pastille grade/XP.
+- Leçons : `.lesson` plaques générées par `app.js` (6 leçons réelles), bouton « Marquer comme lue » (+15 XP, une seule fois), points clés en `.points`.
+- Entraînements : 3 quiz (`#quiz-silhouettes`, `#quiz-stats`, `#quiz-reperes`), feedback instantané (ambre = correct, rouge signal = erreur), record par quiz, +8 XP/bonne réponse, rejouable.
+- Données de quiz : uniquement les chiffres et faits réels du site (comparateur, fiches, chronologie).
